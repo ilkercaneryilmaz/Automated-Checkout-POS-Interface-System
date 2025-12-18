@@ -1,0 +1,688 @@
+2025-05-25 22:14:11,479 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-25 22:14:11,479 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-25 22:14:11,488 - INFO -  * Restarting with stat
+2025-05-25 22:14:11,837 - WARNING -  * Debugger is active!
+2025-05-25 22:14:11,842 - INFO -  * Debugger PIN: 727-020-092
+2025-05-25 22:15:12,529 - INFO - 127.0.0.1 - - [25/May/2025 22:15:12] "GET / HTTP/1.1" 200 -
+2025-05-25 22:15:13,034 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/domates(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,050 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/soğan(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,065 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/yogurt(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,076 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/limon(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,083 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,099 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/ekmek.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,103 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,112 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/pizza(25cm).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,115 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/kola(2.5l).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,124 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/mısır%20geveriği.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,145 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/un%20(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,154 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/yumurta%20(10'lu).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,156 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/su%20(1.5l).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,170 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/tuz(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,172 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/çikolata.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,183 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/zeytin(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,189 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/simit.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,202 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/cips.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,202 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/fıstık%20ezmesi.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,202 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/peynir(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,217 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/çay(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,223 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/süt.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,231 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/dondurma.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,237 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/kıyma(500gr).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,249 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/makarna.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,252 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/patates(1kg).jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,267 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "GET /static/images/tost%20ekmeği.jpg HTTP/1.1" 200 -
+2025-05-25 22:15:13,289 - INFO - 127.0.0.1 - - [25/May/2025 22:15:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-25 22:15:18,979 - INFO - 127.0.0.1 - - [25/May/2025 22:15:18] "[33mGET /kullanici/panel HTTP/1.1[0m" 404 -
+2025-05-25 22:15:45,266 - INFO - 127.0.0.1 - - [25/May/2025 22:15:45] "[33mGET /kullanici/panel HTTP/1.1[0m" 404 -
+2025-05-25 22:17:23,925 - INFO - 127.0.0.1 - - [25/May/2025 22:17:23] "GET /admin HTTP/1.1" 200 -
+2025-05-25 22:17:28,162 - INFO - 127.0.0.1 - - [25/May/2025 22:17:28] "GET /admin/users HTTP/1.1" 200 -
+2025-05-25 22:17:32,221 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "GET / HTTP/1.1" 200 -
+2025-05-25 22:17:32,277 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,291 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,292 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,298 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,301 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,305 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,306 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,307 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,319 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,323 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,329 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,333 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,335 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,339 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,345 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,350 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,353 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,355 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,358 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,361 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,366 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,367 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,371 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,373 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,377 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,379 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:32,383 - INFO - 127.0.0.1 - - [25/May/2025 22:17:32] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:33,895 - INFO - 127.0.0.1 - - [25/May/2025 22:17:33] "GET /admin HTTP/1.1" 200 -
+2025-05-25 22:17:35,526 - INFO - 127.0.0.1 - - [25/May/2025 22:17:35] "GET /admin/users HTTP/1.1" 200 -
+2025-05-25 22:17:37,309 - INFO - 127.0.0.1 - - [25/May/2025 22:17:37] "GET /admin/users/ekle HTTP/1.1" 200 -
+2025-05-25 22:17:39,618 - INFO - 127.0.0.1 - - [25/May/2025 22:17:39] "GET /admin/users/ekle HTTP/1.1" 200 -
+2025-05-25 22:17:49,955 - INFO - 127.0.0.1 - - [25/May/2025 22:17:49] "GET /admin/users HTTP/1.1" 200 -
+2025-05-25 22:17:51,331 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "GET / HTTP/1.1" 200 -
+2025-05-25 22:17:51,393 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,408 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,411 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,412 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,421 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,429 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,433 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,435 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,440 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,444 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,447 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,452 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,455 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,457 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,458 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,462 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,467 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,470 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,473 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,478 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,482 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,485 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,491 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,498 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,501 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,502 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:51,507 - INFO - 127.0.0.1 - - [25/May/2025 22:17:51] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:52,692 - INFO - 127.0.0.1 - - [25/May/2025 22:17:52] "[32mGET /cikis HTTP/1.1[0m" 302 -
+2025-05-25 22:17:52,713 - INFO - 127.0.0.1 - - [25/May/2025 22:17:52] "GET /giris HTTP/1.1" 200 -
+2025-05-25 22:17:52,752 - INFO - 127.0.0.1 - - [25/May/2025 22:17:52] "[33mGET /static/images/cinar_logo.png HTTP/1.1[0m" 404 -
+2025-05-25 22:17:55,655 - INFO - 127.0.0.1 - - [25/May/2025 22:17:55] "[31m[1mPOST /giris HTTP/1.1[0m" 400 -
+2025-05-25 22:17:58,299 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[32mPOST /giris HTTP/1.1[0m" 302 -
+2025-05-25 22:17:58,304 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "GET / HTTP/1.1" 200 -
+2025-05-25 22:17:58,385 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,392 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,402 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,405 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,408 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,416 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,417 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,422 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,422 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,423 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,428 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,432 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,436 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,438 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,441 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,443 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,447 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,452 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,455 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,462 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,466 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,471 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,478 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,481 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,484 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,486 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-25 22:17:58,487 - INFO - 127.0.0.1 - - [25/May/2025 22:17:58] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 13:58:48,999 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 13:58:48,999 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 13:58:49,003 - INFO -  * Restarting with stat
+2025-05-30 13:58:49,497 - WARNING -  * Debugger is active!
+2025-05-30 13:58:49,508 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 13:58:52,935 - INFO - 127.0.0.1 - - [30/May/2025 13:58:52] "GET / HTTP/1.1" 200 -
+2025-05-30 13:58:53,329 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,341 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,346 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/yumurta%20(10'lu).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,350 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/yogurt(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,360 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/soğan(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,370 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/ekmek.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,376 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/zeytin(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,384 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/pizza(25cm).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,391 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/su%20(1.5l).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,394 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/mısır%20geveriği.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,399 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/limon(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,415 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/un%20(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,418 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/çikolata.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,424 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/domates(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,425 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/kola(2.5l).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,426 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/tuz(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,433 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/simit.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,435 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/fıstık%20ezmesi.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,444 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/çay(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,458 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/cips.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,463 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/peynir(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,469 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/süt.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,471 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/dondurma.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,479 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/kıyma(500gr).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,482 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/makarna.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,485 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/patates(1kg).jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,490 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "GET /static/images/tost%20ekmeği.jpg HTTP/1.1" 200 -
+2025-05-30 13:58:53,584 - INFO - 127.0.0.1 - - [30/May/2025 13:58:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-30 13:58:55,638 - INFO - 127.0.0.1 - - [30/May/2025 13:58:55] "GET /giris HTTP/1.1" 200 -
+2025-05-30 13:58:55,802 - INFO - 127.0.0.1 - - [30/May/2025 13:58:55] "[33mGET /static/images/cinar_logo.png HTTP/1.1[0m" 404 -
+2025-05-30 13:58:57,786 - INFO - 127.0.0.1 - - [30/May/2025 13:58:57] "GET /admin/users HTTP/1.1" 200 -
+2025-05-30 13:59:01,099 - INFO - 127.0.0.1 - - [30/May/2025 13:59:01] "GET /admin HTTP/1.1" 200 -
+2025-05-30 13:59:06,584 - INFO - 127.0.0.1 - - [30/May/2025 13:59:06] "GET /admin/login HTTP/1.1" 200 -
+2025-05-30 13:59:36,237 - INFO - 127.0.0.1 - - [30/May/2025 13:59:36] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+2025-05-30 13:59:36,251 - INFO - 127.0.0.1 - - [30/May/2025 13:59:36] "GET /admin HTTP/1.1" 200 -
+2025-05-30 13:59:39,565 - INFO - 127.0.0.1 - - [30/May/2025 13:59:39] "GET /admin/users HTTP/1.1" 200 -
+2025-05-30 13:59:42,598 - INFO - 127.0.0.1 - - [30/May/2025 13:59:42] "[32mGET /admin/users/delete/5 HTTP/1.1[0m" 302 -
+2025-05-30 13:59:42,604 - INFO - 127.0.0.1 - - [30/May/2025 13:59:42] "GET /admin/users HTTP/1.1" 200 -
+2025-05-30 13:59:44,177 - INFO - 127.0.0.1 - - [30/May/2025 13:59:44] "GET /admin/users/ekle HTTP/1.1" 200 -
+2025-05-30 14:00:00,052 - INFO - 127.0.0.1 - - [30/May/2025 14:00:00] "[32mPOST /admin/users/ekle HTTP/1.1[0m" 302 -
+2025-05-30 14:00:00,059 - INFO - 127.0.0.1 - - [30/May/2025 14:00:00] "GET /admin/users HTTP/1.1" 200 -
+2025-05-30 14:00:01,883 - INFO - 127.0.0.1 - - [30/May/2025 14:00:01] "GET /admin/users/ekle HTTP/1.1" 200 -
+2025-05-30 14:00:14,170 - INFO - 127.0.0.1 - - [30/May/2025 14:00:14] "[32mPOST /admin/users/ekle HTTP/1.1[0m" 302 -
+2025-05-30 14:00:14,178 - INFO - 127.0.0.1 - - [30/May/2025 14:00:14] "GET /admin/users HTTP/1.1" 200 -
+2025-05-30 14:09:13,636 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "GET / HTTP/1.1" 200 -
+2025-05-30 14:09:13,653 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,663 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,664 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,666 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,666 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,668 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,671 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,675 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,682 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,684 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,689 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,691 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,693 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,698 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,701 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,706 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,707 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,711 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,715 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,715 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,720 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,724 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,727 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,728 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,734 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,735 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:13,736 - INFO - 127.0.0.1 - - [30/May/2025 14:09:13] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:20,031 - INFO - 127.0.0.1 - - [30/May/2025 14:09:20] "GET /giris HTTP/1.1" 200 -
+2025-05-30 14:09:20,049 - INFO - 127.0.0.1 - - [30/May/2025 14:09:20] "[33mGET /static/images/cinar_logo.png HTTP/1.1[0m" 404 -
+2025-05-30 14:09:26,924 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[32mPOST /giris HTTP/1.1[0m" 302 -
+2025-05-30 14:09:26,930 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "GET / HTTP/1.1" 200 -
+2025-05-30 14:09:26,958 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,959 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,959 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,960 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,961 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,962 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,973 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,976 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,979 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,981 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,984 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,986 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,989 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,992 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,997 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:26,998 - INFO - 127.0.0.1 - - [30/May/2025 14:09:26] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,002 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,007 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,009 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,014 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,017 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,021 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,021 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,024 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,029 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,033 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:27,035 - INFO - 127.0.0.1 - - [30/May/2025 14:09:27] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:09:33,528 - INFO - Ödeme tamamlandı. Ürünler: Domates(1kg) x1 = ₺40.0 | Kola(2.5L) x1 = ₺70.0 | Toplam Tutar: ₺110.0
+2025-05-30 14:09:33,529 - INFO - 127.0.0.1 - - [30/May/2025 14:09:33] "POST /odeme HTTP/1.1" 200 -
+2025-05-30 14:10:15,081 - INFO -  * Detected change in 'c:\\Users\\CAN\\Desktop\\kardeşim ödevimiZ\\app.py', reloading
+2025-05-30 14:10:15,122 - INFO -  * Restarting with stat
+2025-05-30 14:10:15,336 - WARNING -  * Debugger is active!
+2025-05-30 14:10:15,338 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 14:11:08,703 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 14:11:08,704 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 14:11:08,705 - INFO -  * Restarting with stat
+2025-05-30 14:11:08,913 - WARNING -  * Debugger is active!
+2025-05-30 14:11:08,915 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 14:12:10,431 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 14:12:10,431 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 14:12:10,433 - INFO -  * Restarting with stat
+2025-05-30 14:12:10,657 - WARNING -  * Debugger is active!
+2025-05-30 14:12:10,660 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 14:12:11,116 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "GET / HTTP/1.1" 200 -
+2025-05-30 14:12:11,350 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,354 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,354 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,357 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,360 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,362 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,364 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,365 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,378 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,379 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,381 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,383 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,387 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,392 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,393 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,394 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,397 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,403 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,405 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,409 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,411 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,412 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,419 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,420 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,425 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,429 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:11,431 - INFO - 127.0.0.1 - - [30/May/2025 14:12:11] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:12:20,808 - INFO - Ödeme tamamlandı. Ürünler: Limon(1kg) x2 = ₺160.0 | Toplam Tutar: ₺160.0
+2025-05-30 14:12:20,808 - INFO - 127.0.0.1 - - [30/May/2025 14:12:20] "POST /odeme HTTP/1.1" 200 -
+2025-05-30 14:16:57,798 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 14:16:57,798 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 14:16:57,799 - INFO -  * Restarting with stat
+2025-05-30 14:16:57,982 - WARNING -  * Debugger is active!
+2025-05-30 14:16:57,985 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 14:16:59,630 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "GET / HTTP/1.1" 200 -
+2025-05-30 14:16:59,817 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,820 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,824 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,827 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,831 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,836 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,840 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,843 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,848 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,853 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,857 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,858 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,862 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,863 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,868 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,869 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,869 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,876 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,879 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,880 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,881 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,883 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,884 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,888 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,890 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,893 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:16:59,895 - INFO - 127.0.0.1 - - [30/May/2025 14:16:59] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:17:05,468 - INFO - Ödeme tamamlandı. Ürünler: Beyaz Şeker(1kg) x1 = ₺40.0 | Domates(1kg) x1 = ₺40.0 | Toplam Tutar: ₺80.0
+2025-05-30 14:17:05,468 - INFO - 127.0.0.1 - - [30/May/2025 14:17:05] "POST /odeme HTTP/1.1" 200 -
+2025-05-30 14:19:13,616 - INFO -  * Detected change in 'c:\\Users\\CAN\\Desktop\\kardeşim ödevimiZ\\app.py', reloading
+2025-05-30 14:19:13,643 - INFO -  * Restarting with stat
+2025-05-30 14:19:13,845 - WARNING -  * Debugger is active!
+2025-05-30 14:19:13,847 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 14:19:17,189 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "GET / HTTP/1.1" 200 -
+2025-05-30 14:19:17,427 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,430 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,431 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,435 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,436 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,439 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,441 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,443 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,444 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,450 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,453 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,456 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,457 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,461 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,462 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,464 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,465 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,473 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,474 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,477 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,479 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,484 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,487 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,491 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,494 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,500 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:17,500 - INFO - 127.0.0.1 - - [30/May/2025 14:19:17] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:19:22,095 - INFO - Ödeme tamamlandı. Ürünler: Domates(1kg) x2 = ₺80.0 | Kola(2.5L) x1 = ₺70.0 | Limon(1kg) x2 = ₺160.0 | Mısır Geveriği x1 = ₺100.0 | Toplam Tutar: ₺410.0
+2025-05-30 14:19:22,095 - INFO - 127.0.0.1 - - [30/May/2025 14:19:22] "POST /odeme HTTP/1.1" 200 -
+2025-05-30 14:31:30,587 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 14:31:30,588 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 14:31:30,589 - INFO -  * Restarting with stat
+2025-05-30 14:31:30,796 - WARNING -  * Debugger is active!
+2025-05-30 14:31:30,798 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 14:31:33,743 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "GET / HTTP/1.1" 200 -
+2025-05-30 14:31:33,958 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,962 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,965 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,969 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,972 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,977 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,980 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,985 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,986 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,991 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,992 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,993 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,998 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:33,999 - INFO - 127.0.0.1 - - [30/May/2025 14:31:33] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,001 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,007 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,009 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,010 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,010 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,011 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,013 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,013 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,021 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,023 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,026 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,027 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:34,029 - INFO - 127.0.0.1 - - [30/May/2025 14:31:34] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:31:37,800 - INFO - 127.0.0.1 - - [30/May/2025 14:31:37] "[33mGET /kullanici/panel HTTP/1.1[0m" 404 -
+2025-05-30 14:31:42,395 - INFO - 127.0.0.1 - - [30/May/2025 14:31:42] "[33mGET /kullanici/panel HTTP/1.1[0m" 404 -
+2025-05-30 14:32:45,363 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 14:32:45,363 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 14:32:45,364 - INFO -  * Restarting with stat
+2025-05-30 14:32:45,561 - WARNING -  * Debugger is active!
+2025-05-30 14:32:45,563 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 14:32:45,692 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "GET / HTTP/1.1" 200 -
+2025-05-30 14:32:45,696 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "GET / HTTP/1.1" 200 -
+2025-05-30 14:32:45,879 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,884 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,887 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,892 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,896 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,901 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,907 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,908 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,914 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,914 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,918 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,920 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,922 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,927 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,929 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,931 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,934 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,938 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,938 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,943 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,944 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,945 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,951 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,952 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,957 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,958 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:45,959 - INFO - 127.0.0.1 - - [30/May/2025 14:32:45] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:32:54,369 - INFO - Ödeme tamamlandı. Ürünler: Limon(1kg) x3 = ₺240.0 | Kola(2.5L) x2 = ₺140.0 | Toplam Tutar: ₺380.0
+2025-05-30 14:32:54,369 - INFO - 127.0.0.1 - - [30/May/2025 14:32:54] "POST /odeme HTTP/1.1" 200 -
+2025-05-30 14:33:34,387 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 14:33:34,387 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 14:33:34,388 - INFO -  * Restarting with stat
+2025-05-30 14:33:34,613 - WARNING -  * Debugger is active!
+2025-05-30 14:33:34,615 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 14:33:35,624 - INFO - 127.0.0.1 - - [30/May/2025 14:33:35] "GET /admin HTTP/1.1" 200 -
+2025-05-30 14:33:37,546 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "GET / HTTP/1.1" 200 -
+2025-05-30 14:33:37,776 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,779 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,782 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,784 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,786 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,789 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,793 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,796 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,798 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,800 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,804 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,806 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,808 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,811 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,817 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,818 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,819 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,819 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,820 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,822 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,835 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,836 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,838 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,839 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,844 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,846 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:37,847 - INFO - 127.0.0.1 - - [30/May/2025 14:33:37] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:39,349 - INFO - 127.0.0.1 - - [30/May/2025 14:33:39] "[31m[1mPOST /giris HTTP/1.1[0m" 400 -
+2025-05-30 14:33:42,748 - INFO - 127.0.0.1 - - [30/May/2025 14:33:42] "GET /giris HTTP/1.1" 200 -
+2025-05-30 14:33:42,765 - INFO - 127.0.0.1 - - [30/May/2025 14:33:42] "[33mGET /static/images/cinar_logo.png HTTP/1.1[0m" 404 -
+2025-05-30 14:33:45,129 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "GET / HTTP/1.1" 200 -
+2025-05-30 14:33:45,169 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,170 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,175 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,175 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,175 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,176 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,181 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,184 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,190 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,192 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,194 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,197 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,202 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,205 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,208 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,209 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,212 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,216 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,218 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,221 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,224 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,227 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,229 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,232 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,236 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,238 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:45,239 - INFO - 127.0.0.1 - - [30/May/2025 14:33:45] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:33:48,060 - INFO - 127.0.0.1 - - [30/May/2025 14:33:48] "GET /admin/users HTTP/1.1" 200 -
+2025-05-30 14:33:50,215 - INFO - 127.0.0.1 - - [30/May/2025 14:33:50] "GET /admin HTTP/1.1" 200 -
+2025-05-30 14:33:51,991 - INFO - 127.0.0.1 - - [30/May/2025 14:33:51] "[32mGET /cikis HTTP/1.1[0m" 302 -
+2025-05-30 14:33:51,995 - INFO - 127.0.0.1 - - [30/May/2025 14:33:51] "GET /giris HTTP/1.1" 200 -
+2025-05-30 14:33:52,018 - INFO - 127.0.0.1 - - [30/May/2025 14:33:52] "[33mGET /static/images/cinar_logo.png HTTP/1.1[0m" 404 -
+2025-05-30 14:33:55,303 - INFO - 127.0.0.1 - - [30/May/2025 14:33:55] "GET /admin HTTP/1.1" 200 -
+2025-05-30 14:34:18,054 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "GET / HTTP/1.1" 200 -
+2025-05-30 14:34:18,072 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,086 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,086 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,086 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,087 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,087 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,087 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,102 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,102 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,104 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,105 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,112 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,113 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,113 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,116 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,119 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,119 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,131 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,133 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,134 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,139 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,141 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,143 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,146 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,151 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,153 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:34:18,154 - INFO - 127.0.0.1 - - [30/May/2025 14:34:18] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 14:37:22,667 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 14:37:22,667 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 14:37:22,669 - INFO -  * Restarting with stat
+2025-05-30 14:37:22,884 - WARNING -  * Debugger is active!
+2025-05-30 14:37:22,886 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 15:00:01,685 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 15:00:01,686 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 15:00:01,689 - INFO -  * Restarting with stat
+2025-05-30 15:00:02,066 - WARNING -  * Debugger is active!
+2025-05-30 15:00:02,070 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 15:03:01,045 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-30 15:03:01,045 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-30 15:03:01,049 - INFO -  * Restarting with stat
+2025-05-30 15:03:01,529 - WARNING -  * Debugger is active!
+2025-05-30 15:03:01,536 - INFO -  * Debugger PIN: 131-623-831
+2025-05-30 15:03:03,209 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "GET / HTTP/1.1" 200 -
+2025-05-30 15:03:03,699 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,705 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,712 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,719 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,728 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,740 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,753 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,765 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,773 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,787 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,799 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,814 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,822 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,828 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,831 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,837 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,842 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,849 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,855 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,859 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,865 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,877 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,883 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,883 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,889 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,892 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:03,896 - INFO - 127.0.0.1 - - [30/May/2025 15:03:03] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:03:05,164 - INFO - 127.0.0.1 - - [30/May/2025 15:03:05] "GET /admin HTTP/1.1" 200 -
+2025-05-30 15:03:05,879 - INFO - 127.0.0.1 - - [30/May/2025 15:03:05] "GET /giris HTTP/1.1" 200 -
+2025-05-30 15:03:05,934 - INFO - 127.0.0.1 - - [30/May/2025 15:03:05] "[33mGET /static/images/cinar_logo.png HTTP/1.1[0m" 404 -
+2025-05-30 15:03:32,300 - INFO - Ödeme tamamlandı. Ürünler: Beyaz Şeker(1kg) x9 = ₺360.0 | Limon(1kg) x1 = ₺80.0 | Toplam Tutar: ₺440.0
+2025-05-30 15:03:32,301 - INFO - 127.0.0.1 - - [30/May/2025 15:03:32] "POST /odeme HTTP/1.1" 200 -
+2025-05-30 15:03:50,599 - INFO - 127.0.0.1 - - [30/May/2025 15:03:50] "GET /admin/users HTTP/1.1" 200 -
+2025-05-30 15:03:51,819 - INFO - 127.0.0.1 - - [30/May/2025 15:03:51] "GET /admin/users/ekle HTTP/1.1" 200 -
+2025-05-30 15:04:01,451 - INFO - 127.0.0.1 - - [30/May/2025 15:04:01] "GET /admin/login HTTP/1.1" 200 -
+2025-05-30 15:04:04,177 - INFO - 127.0.0.1 - - [30/May/2025 15:04:04] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+2025-05-30 15:04:04,193 - INFO - 127.0.0.1 - - [30/May/2025 15:04:04] "GET /admin HTTP/1.1" 200 -
+2025-05-30 15:04:07,138 - INFO - 127.0.0.1 - - [30/May/2025 15:04:07] "GET /admin HTTP/1.1" 200 -
+2025-05-30 15:04:17,994 - INFO - 127.0.0.1 - - [30/May/2025 15:04:17] "GET /admin/users HTTP/1.1" 200 -
+2025-05-30 15:04:19,625 - INFO - 127.0.0.1 - - [30/May/2025 15:04:19] "GET /admin/users/ekle HTTP/1.1" 200 -
+2025-05-30 15:04:34,638 - INFO - 127.0.0.1 - - [30/May/2025 15:04:34] "GET /admin/users/edit/6 HTTP/1.1" 200 -
+2025-05-30 15:04:41,108 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "GET / HTTP/1.1" 200 -
+2025-05-30 15:04:41,227 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,254 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,262 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,268 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,289 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,297 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,303 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,321 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,328 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,337 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,359 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,360 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,380 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,385 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,398 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,402 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,423 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,436 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,444 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,449 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,454 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,466 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,497 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,502 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,510 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,522 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:41,545 - INFO - 127.0.0.1 - - [30/May/2025 15:04:41] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:04:49,672 - INFO - 127.0.0.1 - - [30/May/2025 15:04:49] "[32mGET /cikis HTTP/1.1[0m" 302 -
+2025-05-30 15:04:49,683 - INFO - 127.0.0.1 - - [30/May/2025 15:04:49] "GET /giris HTTP/1.1" 200 -
+2025-05-30 15:04:49,750 - INFO - 127.0.0.1 - - [30/May/2025 15:04:49] "[33mGET /static/images/cinar_logo.png HTTP/1.1[0m" 404 -
+2025-05-30 15:05:00,789 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[32mPOST /giris HTTP/1.1[0m" 302 -
+2025-05-30 15:05:00,805 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "GET / HTTP/1.1" 200 -
+2025-05-30 15:05:00,891 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,895 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,899 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,901 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,903 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,920 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,931 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,936 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,937 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,945 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,951 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,963 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,971 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,978 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,987 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:00,989 - INFO - 127.0.0.1 - - [30/May/2025 15:05:00] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,000 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,007 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,010 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,022 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,030 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,035 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,040 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,044 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,052 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,062 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:05:01,064 - INFO - 127.0.0.1 - - [30/May/2025 15:05:01] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:08:37,207 - INFO - 127.0.0.1 - - [30/May/2025 15:08:37] "GET /admin/users HTTP/1.1" 200 -
+2025-05-30 15:08:48,930 - INFO - 127.0.0.1 - - [30/May/2025 15:08:48] "[32mPOST /admin/ekle HTTP/1.1[0m" 302 -
+2025-05-30 15:08:48,937 - INFO - 127.0.0.1 - - [30/May/2025 15:08:48] "GET /admin HTTP/1.1" 200 -
+2025-05-30 15:10:22,583 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "GET / HTTP/1.1" 200 -
+2025-05-30 15:10:22,660 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/beyaz%20şeker(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,678 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/domates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,678 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/kola(2.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,684 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/limon(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,689 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/mısır%20geveriği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,696 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/yumurta%20(10'lu).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,699 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/soğan(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,707 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/yogurt(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,716 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/meyve%20suyu%20(1l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,720 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/ekmek.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,729 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/zeytin(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,731 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/pizza(25cm).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,770 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/su%20(1.5l).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,785 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/un%20(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,791 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/çikolata.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,801 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/tuz(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,803 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/simit.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,811 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/fıstık%20ezmesi.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,811 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/çay(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,818 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/cips.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,828 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/peynir(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,833 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/süt.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,838 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/dondurma.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,844 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/kıyma(500gr).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,849 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/makarna.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,855 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/patates(1kg).jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:22,861 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[33mGET /static/images/diş%20macunu.jpg HTTP/1.1[0m" 404 -
+2025-05-30 15:10:22,864 - INFO - 127.0.0.1 - - [30/May/2025 15:10:22] "[36mGET /static/images/tost%20ekmeği.jpg HTTP/1.1[0m" 304 -
+2025-05-30 15:10:27,862 - INFO - Ödeme tamamlandı. Ürünler: diş macunu x3 = ₺300.0 | Toplam Tutar: ₺300.0
+2025-05-30 15:10:27,864 - INFO - 127.0.0.1 - - [30/May/2025 15:10:27] "POST /odeme HTTP/1.1" 200 -

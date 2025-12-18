@@ -1,0 +1,19 @@
+<a href="{{ url_for('add_user') }}" class="btn btn-primary" style="margin-bottom: 15px;">Yeni Kullanıcı Ekle</a>
+<h2>Kullanıcı Listesi</h2>
+<table border="1" cellpadding="10">
+  <tr>
+    <th>ID</th><th>Telefon</th><th>İsim</th><th>Yetki</th><th>İşlem</th>
+  </tr>
+  {% for user in users %}
+    <tr>
+      <td>{{ user["id"] }}</td>
+      <td>{{ user["phone"] }}</td>
+      <td>{{ user["name"] }}</td>
+      <td>{{ "Admin" if user["is_admin"] else "Kullanıcı" }}</td>
+      <td>
+        <a href="/admin/users/edit/{{ user['id'] }}">Düzenle</a> |
+        <a href="/admin/users/delete/{{ user['id'] }}" onclick="return confirm('Silmek istediğine emin misin?')">Sil</a>
+      </td>
+    </tr>
+  {% endfor %}
+</table>

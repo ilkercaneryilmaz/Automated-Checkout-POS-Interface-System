@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ürün Düzenle</title>
+</head>
+<body>
+    <h1>Ürün Düzenle - {{ urun.name }}</h1>
+    <form method="POST" action="/admin/urun/{{ urun.id }}">
+        <label>Ürün Adı:</label><br>
+        <input type="text" name="isim" value="{{ urun.name }}" required><br><br>
+        <label>Fiyat (₺):</label><br>
+        <input type="number" name="fiyat" value="{{ urun.price }}" required><br><br>
+        <input type="submit" value="Güncelle">
+    </form>
+    <br>
+    <a href="/admin">← Geri Dön</a>
+</body>
+</html>

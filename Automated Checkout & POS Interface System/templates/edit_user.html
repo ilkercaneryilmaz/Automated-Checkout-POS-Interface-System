@@ -1,0 +1,10 @@
+<h2>Kullanıcıyı Düzenle</h2>
+<form method="POST">
+  <label>Telefon:</label><br>
+  <input name="phone" value="{{ user['phone'] }}"><br>
+  <label>Ad:</label><br>
+  <input name="name" value="{{ user['name'] }}"><br>
+  <label>Admin mi?</label>
+  <input type="checkbox" name="is_admin" {% if user['is_admin'] %}checked{% endif %}><br><br>
+  <button type="submit">Kaydet</button>
+</form>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Çınar Süpermarket Hızlı Kasa</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      width: 100%;
+      text-align: center;
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    h1 {
+      text-align: left;
+      color: #2c3e50;
+      padding-left: 20px;
+    }
+
+    .urunler {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+      padding: 50px;
+    }
+
+    .kart {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 20px;
+    }
+
+    .kart img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .kart h3 {
+      margin: 14px 0 5px;
+    }
+
+    .kart p {
+      color: #27ae60;
+      font-weight: bold;
+    }
+
+    .kart button {
+      background: #27ae60;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 5px;
+    }
+
+    .sepet-toggle-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background-color: #27ae60;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      z-index: 1001;
+    }
+
+    .panel {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      max-width: 800px;
+      height: 80%;
+      background: white;
+      display: none;
+      flex-direction: column;
+      z-index: 1000;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      overflow-y: auto;
+    }
+
+    .panel.active {
+      display: flex;
+    }
+
+    .panel-header {
+      background-color: #27ae60;
+      color: white;
+      padding: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+      position: relative;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    .sepet-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 15px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .sepet-item span {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .sepet-controls button {
+      margin: 0 5px;
+      padding: 4px 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .sil-btn {
+      background-color: red;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      padding: 5px 10px;
+      font-size: 16px;
+    }
+
+    .toplam {
+      text-align: right;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 10px 20px;
+    }
+
+    .panel button.odeme {
+      margin: 15px;
+      background-color: #27ae60;
+      color: white;
+      font-size: 18px;
+      padding: 10px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>Çınar Süpermarket Hızlı Kasa</header>
+{% if session.kullanici %}
+  <div style="background-color: #ecf0f1; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; font-size: 18px;">
+    <div>👋 Hoş geldiniz, <strong>{{ session.kullanici }}</strong></div>
+    <div>
+      <a href="/cikis" style="text-decoration: none; color: red;">Çıkış</a>
+    </div>
+  </div>
+{% else %}
+  <div style="background-color: #ecf0f1; padding: 10px 20px; text-align: right;">
+    <a href="/giris" style="text-decoration: none; font-size: 18px; color: #2c3e50;">🔐 Giriş Yap</a>
+  </div>
+{% endif %}
+
+
+<h1>Ürünler</h1>
+
+<button class="sepet-toggle-btn" onclick="togglePanel()">Sepeti Göster</button>
+
+<div class="panel" id="sepetPanel">
+  <div class="panel-header">
+    Sepetiniz
+    <span class="close-btn" onclick="closePanel()">&times;</span>
+  </div>
+  <div id="sepetListesi"></div>
+  <div class="toplam" id="toplamTutar">Toplam: ₺0</div>
+  <button class="odeme" onclick="odemeTamamla()">Ödeme</button>
+</div>
+
+<div class="urunler">
+  {% for urun in storage %}
+  <div class="kart">
+    <img src="{{ url_for('static', filename='images/' + urun[1]|lower + '.jpg') }}" alt="{{ urun[1] }}">
+    <h3>{{ urun[1] }}</h3>
+    <p>₺{{ urun[2] }}</p>
+    <button onclick="sepeteEkle('{{ urun[1] }}', {{ urun[2] }})">Sepete Ekle</button>
+    <div>
+      <button onclick="miktarAzalt('{{ urun[1] }}')">-</button>
+      <span id="{{ urun[1] }}_miktar">1</span>
+      <button onclick="miktarArttir('{{ urun[1] }}')">+</button>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<script>
+  const urunFiyatlari = {
+    {% for urun in storage %}
+    "{{ urun[1] }}": {{ urun[2] }}{% if not loop.last %},{% endif %}
+    {% endfor %}
+  };
+
+  let sepet = {};
+  let toplam = 0;
+
+  function sepeteEkle(urun, fiyat) {
+    const miktar = parseInt(document.getElementById(`${urun}_miktar`).textContent);
+    sepet[urun] = (sepet[urun] || 0) + miktar;
+    guncelleSepet();
+    document.getElementById(`${urun}_miktar`).textContent = 1;
+  }
+
+  function miktarArttir(urun) {
+    const el = document.getElementById(`${urun}_miktar`);
+    el.textContent = parseInt(el.textContent) + 1;
+  }
+
+  function miktarAzalt(urun) {
+    const el = document.getElementById(`${urun}_miktar`);
+    let val = parseInt(el.textContent);
+    if (val > 1) el.textContent = val - 1;
+  }
+
+  function guncelleSepet() {
+    const panel = document.getElementById("sepetListesi");
+    panel.innerHTML = "";
+    toplam = 0;
+
+    for (let urun in sepet) {
+      let adet = sepet[urun];
+      let fiyat = urunFiyatlari[urun];
+      let urunToplam = adet * fiyat;
+      toplam += urunToplam;
+
+      const div = document.createElement("div");
+      div.className = "sepet-item";
+      div.innerHTML = `
+        <span>${urun} - ₺${urunToplam.toFixed(2)}</span>
+        <div class="sepet-controls">
+          <button onclick="azaltSepet('${urun}')">-</button>
+          <span>${adet}</span>
+          <button onclick="arttirSepet('${urun}')">+</button>
+          <button class="sil-btn" onclick="silUrun('${urun}')">Sil</button>
+        </div>
+      `;
+      panel.appendChild(div);
+    }
+
+    document.getElementById("toplamTutar").textContent = `Toplam: ₺${toplam.toFixed(2)}`;
+  }
+
+  function azaltSepet(urun) {
+    if (sepet[urun] > 1) sepet[urun]--;
+    else delete sepet[urun];
+    guncelleSepet();
+  }
+
+  function arttirSepet(urun) {
+    sepet[urun]++;
+    guncelleSepet();
+  }
+
+  function silUrun(urun) {
+    delete sepet[urun];
+    guncelleSepet();
+  }
+
+  function togglePanel() {
+    document.getElementById("sepetPanel").classList.toggle("active");
+  }
+
+  function closePanel() {
+    document.getElementById("sepetPanel").classList.remove("active");
+  }
+
+  function odemeTamamla() {
+    fetch('/odeme', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ sepet: sepet })
+    })
+    .then(response => response.json())
+    .then(data => {
+      alert(data.message);
+      sepet = {};
+      guncelleSepet();
+      closePanel();
+    });
+  }
+</script>
+
+</body>
+</html>

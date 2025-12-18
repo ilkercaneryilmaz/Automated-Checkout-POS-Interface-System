@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Telefonla Giriş - Çınar Süpermarket</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+    body, html {
+      margin: 0; padding: 0; height: 100%;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    .login-container {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      width: 350px;
+      max-width: 90vw;
+      text-align: center;
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+      font-weight: 600;
+      font-size: 28px;
+      letter-spacing: 1.2px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin-bottom: 8px;
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    input[type="tel"] {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+      outline: none;
+      transition: box-shadow 0.3s ease;
+    }
+    input[type="tel"]:focus {
+      box-shadow: 0 0 10px #2ecc71;
+      background-color: #fff;
+      color: #333;
+    }
+
+    .btn-login {
+      margin-top: 25px;
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: #27ae60;
+      font-size: 18px;
+      font-weight: 600;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      box-shadow: 0 5px 15px rgba(39, 174, 96, 0.6);
+    }
+
+    .btn-login:hover {
+      background: #219150;
+      box-shadow: 0 8px 20px rgba(33, 145, 80, 0.8);
+    }
+
+    .info-text {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #d0f0d7;
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media(max-width: 400px) {
+      .login-container {
+        padding: 30px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Telefonla Giriş Yap</h2>
+    <form id="loginForm" method="POST" action="/giris" onsubmit="return girisKontrol()">
+      <label for="phone">Telefon Numaranız</label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="0551 123 45 67"
+        pattern="^05\d{2} \d{3} \d{2} \d{2}$"
+        required
+        autocomplete="tel"
+        maxlength="13"
+      />
+      <button type="submit" class="btn-login">Giriş Yap</button>
+    </form>
+    <p class="info-text">Lütfen telefon numaranızı "0xxx xxx xx xx" formatında giriniz.</p>
+  </div>
+
+  <script>
+    function girisKontrol() {
+      const phoneInput = document.getElementById('phone');
+      const regex = /^05\d{2} \d{3} \d{2} \d{2}$/;
+
+      if (!regex.test(phoneInput.value)) {
+        alert('Lütfen telefon numaranızı doğru formatta giriniz! (Örnek: 0551 123 45 67)');
+        phoneInput.focus();
+        return false;
+      }
+      return true;
+    }
+  </script>
+</body>
+</html>
